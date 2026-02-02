@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple User Management Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Simple User Management</h1>
+
+    <div class="controls">
+      <input id="search" placeholder="Search users..." type="search">
+    </div>
+
+    <ul id="userList" class="user-list" aria-live="polite"></ul>
+
+    <form id="addForm" class="add-form" aria-label="Add user">
+      <input id="name" placeholder="Name" required>
+      <input id="email" placeholder="Email" type="email" required>
+      <button type="submit">Add User</button>
+    </form>
+
+    <p class="note">This is a static demo using <code>localStorage</code>. No server required.</p>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
